@@ -1,0 +1,10 @@
+{
+  "name": "SentinelAI Risk Copilot",
+  "description": "Real-time transaction fraud detection, adaptive risk scoring engine, and beginner-friendly AI voice copilot.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
